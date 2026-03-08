@@ -1,0 +1,27 @@
+
+@page {
+    size: A4 landscape;
+    border-collapse: collapse; 
+    margin: 0.5cm;
+}
+
+.summary-table td, .summary-table th {
+    padding: 2px;
+    font-size: 10pt; 
+    font-family: sans-serif;
+}
+
+td, th {
+    padding: 2px;
+    font-size: 6pt; 
+    font-family: sans-serif;
+}
+
+tr:nth-child(even) {
+    background: #E0FFE0;
+}
+
+tr:hover {
+    background: silver;
+    cursor: pointer;
+}
