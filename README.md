@@ -8,12 +8,12 @@ Steps to export a suitable csv (assumes Finnish UI in Procountor):
 
 Usage:
 
-Default: output pdf report as "maksuraportti_20260210-20260228.pdf" (first and last date in report)
+Default: output pdf report with filename including first and last date in report.
 
-# ./rep.py out.csv
+  ./rep.py out.csv
 
 Custom report filename
 
-# ./rep.py -o report.pdf out.csv
+  ./rep.py -o report.pdf out.csv
 
 If you want report to look nice in English, edit the template in the script.
